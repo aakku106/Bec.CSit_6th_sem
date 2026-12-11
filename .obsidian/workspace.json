@@ -37,8 +37,8 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOTNET/LAB/DOTNET_Labs_All.md",
-                "mode": "source",
+                "file": "README.md",
+                "mode": "preview",
                 "source": false,
                 "backlinks": true,
                 "backlinkOpts": {
@@ -52,7 +52,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "DOTNET_Labs_All"
+              "title": "README"
             }
           },
           {
@@ -204,7 +204,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOTNET/LAB/DOTNET_Labs_All.md",
+                "file": "README.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -261,7 +261,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "DOTNET/LAB/DOTNET_Labs_All.md",
+                "file": "README.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -300,7 +300,6 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "markdown-importer:Open format converter": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -316,14 +315,18 @@
   },
   "active": "558095590880de5a",
   "lastOpenFiles": [
+    "CDC.md",
+    "CDC/Syllabus.md",
+    "CDC/outputs.pdf",
+    "CDC/Exam.md",
+    "CDC/LAB/CDC_LAB_All_Compiled.md",
+    "CDC/LAB/CDC_LAB_All.md",
+    "DOTNET/LAB/DOTNET_Labs_All.md",
     "DOTNET/LAB/DOTNET_Labs_Code.md",
     "DOTNET/EXAM.md",
     "DOTNET/Syllabus.md",
     "DOTNET/LAB/CSIT- Lab 1&2.pdf",
     "DOTNET/LAB/CSIT- Lab 5,6.pdf",
-    "DOTNET/LAB/DOTNET_Labs_All.md",
-    "CDC/LAB/CDC_LAB_All.md",
-    "CDC.md",
     "E-Com/EXAM.md",
     "CDC/LAB",
     "BSc.CSIT.md",
@@ -344,13 +347,10 @@
     "Software Engenearing.md",
     "E-government.md",
     "Token.md",
-    "SE/EXAM.md",
     "SE/hamrocsit-pdf-viewer-suresh-chand-0ab2ddeaf76d.pdf",
     "SE/HAMROCSIT PDF VIEWER | SURESH CHAND.pdf",
-    "SE/Syllabus.md",
     "SE/hamrocsit-pdf-viewer-suresh-chand-0ab2ddeaf76d.pdf.download/hamrocsit-pdf-viewer-suresh-chand-0ab2ddeaf76d.pdf",
     "SE/hamrocsit-pdf-viewer-suresh-chand-0ab2ddeaf76d.pdf.download",
-    "Untitled.canvas",
-    "SE/Unit 2 Software Processes.pdf"
+    "Untitled.canvas"
   ]
 }
